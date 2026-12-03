@@ -49,7 +49,7 @@ Universal / mappings ++= {
   }
 }.value
 
-Universal / javaOptions ++= Seq("-XX:MaxRAMPercentage=90.0")
+Universal / javaOptions ++= Seq("-XX:MaxRAMPercentage=90.0", "-XX:ActiveProcessorCount=2")
 
 val dockerUser = "docker"
 val dockerGroup = "docker"
